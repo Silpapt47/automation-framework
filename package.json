@@ -1,0 +1,23 @@
+{
+  "name": "automation-framework",
+  "version": "1.0.0",
+  "description": "Production ready framework playwright+TypeScript automation framework with POM, API Testing, BDD, GitHub actions, reporting",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Silpapt47/automation-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Silpapt47/automation-framework/issues"
+  },
+  "homepage": "https://github.com/Silpapt47/automation-framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
