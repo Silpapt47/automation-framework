@@ -1,11 +1,8 @@
-import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/LoginPage';
+import { test, expect } from '../fixtures/test.fixture';
 
-test('User can login successfully', async ({ page }) => {
+test('User can login successfully', async ({ page, loginPage }) => {
 
-    const loginPage = new LoginPage(page);
-
-    await page.goto('https://www.saucedemo.com/');
+    await page.goto('/');
 
     await loginPage.login('standard_user', 'secret_sauce');
 
