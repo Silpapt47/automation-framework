@@ -32,3 +32,7 @@ Then('the response should contain the created user\'s name', async function (thi
 
     expect(responseBody.name).toBe('Test User');
 });
+
+When('I send a GET request for an invalid user', async function (this: CustomWorld) {
+  this.apiResponse = await this.apiClient.get('/users/99999');
+});

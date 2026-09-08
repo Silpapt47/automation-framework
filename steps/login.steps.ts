@@ -23,3 +23,14 @@ When('I click the login button', async function (this: CustomWorld) {
 Then('I should be logged in successfully', async function (this: CustomWorld) {
     await expect(this.page).toHaveURL(/inventory/);
 });
+
+When('I enter invalid username and password', async function (this: CustomWorld) {
+  await this.loginPage.login(
+    'invalid_user',
+    'invalid_password'
+  );
+});
+
+Then('I should not be logged in', async function (this: CustomWorld) {
+  await expect(this.page).not.toHaveURL(/inventory/);
+});
